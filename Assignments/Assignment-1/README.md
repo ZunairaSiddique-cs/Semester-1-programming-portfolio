@@ -1,3 +1,5 @@
+SMART TRAVEL PLANNER - ZUNAIRA SIIDIQUE - FATIMA MUDASSAR
+
 Assignment 1 : Trip Budget Planner
 Description:
 This project is a C++ based Trip budget Planner that calculates the estimated cost of a trip based on different factors.
